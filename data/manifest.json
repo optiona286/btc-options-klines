@@ -5,25 +5,57 @@
   "dataType": "OPTION_MARK_PRICE_OHLC",
   "volumeAvailable": false,
   "window": "Expiry UTC date minus two days through expiry UTC date",
-  "generatedAt": "2026-12-02T09:13:22.493Z",
-  "sourceFiles": 2507,
+  "generatedAt": "2026-12-04T07:22:47.971Z",
+  "sourceFiles": 2509,
   "files": [
+    {
+      "name": "2026-12-05",
+      "path": "2026-12-05.json.gz",
+      "date": "2026-12-05",
+      "interval": "1h",
+      "size": 40243,
+      "modifiedAt": "2026-12-04T07:22:47.971Z",
+      "sourceDays": 1,
+      "firstDate": "2026-12-03",
+      "lastDate": "2026-12-03",
+      "missingDates": [
+        "2026-12-04",
+        "2026-12-05"
+      ],
+      "barCount": 1562,
+      "symbolCount": 76,
+      "volumeAvailable": false
+    },
+    {
+      "name": "2026-12-04",
+      "path": "2026-12-04.json.gz",
+      "date": "2026-12-04",
+      "interval": "1h",
+      "size": 113657,
+      "modifiedAt": "2026-12-04T07:22:47.971Z",
+      "sourceDays": 2,
+      "firstDate": "2026-12-02",
+      "lastDate": "2026-12-03",
+      "missingDates": [
+        "2026-12-04"
+      ],
+      "barCount": 4958,
+      "symbolCount": 134,
+      "volumeAvailable": false
+    },
     {
       "name": "2026-12-03",
       "path": "2026-12-03.json.gz",
       "date": "2026-12-03",
       "interval": "1h",
-      "size": 35465,
-      "modifiedAt": "2026-12-02T09:13:22.493Z",
-      "sourceDays": 1,
+      "size": 82289,
+      "modifiedAt": "2026-12-04T07:22:47.971Z",
+      "sourceDays": 3,
       "firstDate": "2026-12-01",
-      "lastDate": "2026-12-01",
-      "missingDates": [
-        "2026-12-02",
-        "2026-12-03"
-      ],
-      "barCount": 1386,
-      "symbolCount": 60,
+      "lastDate": "2026-12-03",
+      "missingDates": [],
+      "barCount": 3324,
+      "symbolCount": 62,
       "volumeAvailable": false
     },
     {
@@ -31,15 +63,13 @@
       "path": "2026-12-02.json.gz",
       "date": "2026-12-02",
       "interval": "1h",
-      "size": 69433,
-      "modifiedAt": "2026-12-02T09:13:22.493Z",
-      "sourceDays": 2,
+      "size": 80537,
+      "modifiedAt": "2026-12-04T07:22:45.615Z",
+      "sourceDays": 3,
       "firstDate": "2026-11-30",
-      "lastDate": "2026-12-01",
-      "missingDates": [
-        "2026-12-02"
-      ],
-      "barCount": 2758,
+      "lastDate": "2026-12-02",
+      "missingDates": [],
+      "barCount": 3270,
       "symbolCount": 64,
       "volumeAvailable": false
     },
@@ -42003,6 +42033,6 @@
       "dataType": "OPTION_MARK_PRICE_OHLC_SAMPLED"
     }
   ],
-  "totalBars": 2062834,
-  "totalBytes": 49283629
+  "totalBars": 2071804,
+  "totalBytes": 49495457
 }
