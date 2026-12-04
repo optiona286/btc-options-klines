@@ -10,8 +10,8 @@
       "path": "binance-2026-12-04.json.gz",
       "date": "2026-12-04",
       "interval": "15m",
-      "size": 127831,
-      "modifiedAt": "2026-12-04T07:52:57.011Z",
+      "size": 127889,
+      "modifiedAt": "2026-12-04T07:57:38.735Z",
       "sourceDays": 3,
       "firstDate": "2026-12-02",
       "lastDate": "2026-12-04",
@@ -2728,5 +2728,5 @@
       "dataType": "OPTION_TRADE_OHLC"
     }
   ],
-  "generatedAt": "2026-12-04T07:52:57.031Z"
+  "generatedAt": "2026-12-04T07:57:38.755Z"
 }
