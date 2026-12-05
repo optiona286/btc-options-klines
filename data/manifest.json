@@ -5,25 +5,42 @@
   "dataType": "OPTION_MARK_PRICE_OHLC",
   "volumeAvailable": false,
   "window": "Expiry UTC date minus two days through expiry UTC date",
-  "generatedAt": "2026-12-04T07:22:47.971Z",
-  "sourceFiles": 2509,
+  "generatedAt": "2026-12-05T11:48:48.763Z",
+  "sourceFiles": 2510,
   "files": [
+    {
+      "name": "2026-12-06",
+      "path": "2026-12-06.json.gz",
+      "date": "2026-12-06",
+      "interval": "1h",
+      "size": 46920,
+      "modifiedAt": "2026-12-05T11:48:48.763Z",
+      "sourceDays": 1,
+      "firstDate": "2026-12-04",
+      "lastDate": "2026-12-04",
+      "missingDates": [
+        "2026-12-05",
+        "2026-12-06"
+      ],
+      "barCount": 1824,
+      "symbolCount": 96,
+      "volumeAvailable": false
+    },
     {
       "name": "2026-12-05",
       "path": "2026-12-05.json.gz",
       "date": "2026-12-05",
       "interval": "1h",
-      "size": 40243,
-      "modifiedAt": "2026-12-04T07:22:47.971Z",
-      "sourceDays": 1,
+      "size": 90453,
+      "modifiedAt": "2026-12-05T11:48:48.763Z",
+      "sourceDays": 2,
       "firstDate": "2026-12-03",
-      "lastDate": "2026-12-03",
+      "lastDate": "2026-12-04",
       "missingDates": [
-        "2026-12-04",
         "2026-12-05"
       ],
-      "barCount": 1562,
-      "symbolCount": 76,
+      "barCount": 3552,
+      "symbolCount": 108,
       "volumeAvailable": false
     },
     {
@@ -31,16 +48,14 @@
       "path": "2026-12-04.json.gz",
       "date": "2026-12-04",
       "interval": "1h",
-      "size": 113657,
-      "modifiedAt": "2026-12-04T07:22:47.971Z",
-      "sourceDays": 2,
+      "size": 136115,
+      "modifiedAt": "2026-12-05T11:48:48.763Z",
+      "sourceDays": 3,
       "firstDate": "2026-12-02",
-      "lastDate": "2026-12-03",
-      "missingDates": [
-        "2026-12-04"
-      ],
-      "barCount": 4958,
-      "symbolCount": 134,
+      "lastDate": "2026-12-04",
+      "missingDates": [],
+      "barCount": 6042,
+      "symbolCount": 136,
       "volumeAvailable": false
     },
     {
@@ -42033,6 +42048,6 @@
       "dataType": "OPTION_MARK_PRICE_OHLC_SAMPLED"
     }
   ],
-  "totalBars": 2071804,
-  "totalBytes": 49495457
+  "totalBars": 2076702,
+  "totalBytes": 49615045
 }
