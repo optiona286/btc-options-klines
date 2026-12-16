@@ -5,24 +5,71 @@
   "dataType": "OPTION_MARK_PRICE_OHLC",
   "volumeAvailable": false,
   "window": "Expiry UTC date minus two days through expiry UTC date",
-  "generatedAt": "2026-12-13T12:44:45.173Z",
-  "sourceFiles": 2518,
+  "generatedAt": "2026-12-16T06:34:36.113Z",
+  "sourceFiles": 2521,
   "files": [
+    {
+      "name": "2026-12-17",
+      "path": "2026-12-17.json.gz",
+      "date": "2026-12-17",
+      "interval": "1h",
+      "size": 36148,
+      "modifiedAt": "2026-12-16T06:34:36.113Z",
+      "sourceDays": 1,
+      "firstDate": "2026-12-15",
+      "lastDate": "2026-12-15",
+      "missingDates": [
+        "2026-12-16",
+        "2026-12-17"
+      ],
+      "barCount": 1428,
+      "symbolCount": 64,
+      "volumeAvailable": false
+    },
+    {
+      "name": "2026-12-16",
+      "path": "2026-12-16.json.gz",
+      "date": "2026-12-16",
+      "interval": "1h",
+      "size": 72722,
+      "modifiedAt": "2026-12-16T06:34:36.113Z",
+      "sourceDays": 2,
+      "firstDate": "2026-12-14",
+      "lastDate": "2026-12-15",
+      "missingDates": [
+        "2026-12-16"
+      ],
+      "barCount": 2916,
+      "symbolCount": 72,
+      "volumeAvailable": false
+    },
+    {
+      "name": "2026-12-15",
+      "path": "2026-12-15.json.gz",
+      "date": "2026-12-15",
+      "interval": "1h",
+      "size": 86990,
+      "modifiedAt": "2026-12-16T06:34:36.113Z",
+      "sourceDays": 3,
+      "firstDate": "2026-12-13",
+      "lastDate": "2026-12-15",
+      "missingDates": [],
+      "barCount": 3602,
+      "symbolCount": 70,
+      "volumeAvailable": false
+    },
     {
       "name": "2026-12-14",
       "path": "2026-12-14.json.gz",
       "date": "2026-12-14",
       "interval": "1h",
-      "size": 40209,
-      "modifiedAt": "2026-12-13T12:44:45.173Z",
-      "sourceDays": 1,
+      "size": 92444,
+      "modifiedAt": "2026-12-16T06:34:33.919Z",
+      "sourceDays": 3,
       "firstDate": "2026-12-12",
-      "lastDate": "2026-12-12",
-      "missingDates": [
-        "2026-12-13",
-        "2026-12-14"
-      ],
-      "barCount": 1622,
+      "lastDate": "2026-12-14",
+      "missingDates": [],
+      "barCount": 3862,
       "symbolCount": 70,
       "volumeAvailable": false
     },
@@ -31,15 +78,13 @@
       "path": "2026-12-13.json.gz",
       "date": "2026-12-13",
       "interval": "1h",
-      "size": 94842,
-      "modifiedAt": "2026-12-13T12:44:45.173Z",
-      "sourceDays": 2,
+      "size": 107351,
+      "modifiedAt": "2026-12-16T06:34:31.663Z",
+      "sourceDays": 3,
       "firstDate": "2026-12-11",
-      "lastDate": "2026-12-12",
-      "missingDates": [
-        "2026-12-13"
-      ],
-      "barCount": 3956,
+      "lastDate": "2026-12-13",
+      "missingDates": [],
+      "barCount": 4628,
       "symbolCount": 84,
       "volumeAvailable": false
     },
@@ -42168,6 +42213,6 @@
       "dataType": "OPTION_MARK_PRICE_OHLC_SAMPLED"
     }
   ],
-  "totalBars": 2114490,
-  "totalBytes": 50534621
+  "totalBars": 2125348,
+  "totalBytes": 50795225
 }
