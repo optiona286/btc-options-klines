@@ -6,6 +6,23 @@
   "window": "Expiry Taipei date minus two days through expiry Taipei date",
   "files": [
     {
+      "name": "data1:2026-12-23",
+      "path": "binance-2026-12-23.json.gz",
+      "date": "2026-12-23",
+      "interval": "15m",
+      "size": 68453,
+      "modifiedAt": "2026-12-23T07:51:16.504Z",
+      "sourceDays": 3,
+      "firstDate": "2026-12-21",
+      "lastDate": "2026-12-23",
+      "barCount": 7220,
+      "symbolCount": 32,
+      "volumeAvailable": true,
+      "provider": "Binance",
+      "dataType": "OPTION_TRADE_OHLC",
+      "missingDates": []
+    },
+    {
       "name": "data1:2026-12-22",
       "path": "binance-2026-12-22.json.gz",
       "date": "2026-12-22",
@@ -3034,5 +3051,5 @@
       "dataType": "OPTION_TRADE_OHLC"
     }
   ],
-  "generatedAt": "2026-12-22T07:55:49.681Z"
+  "generatedAt": "2026-12-23T07:51:16.521Z"
 }
